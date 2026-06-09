@@ -1,0 +1,14 @@
+import axios from "axios";
+
+const TOKEN ="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJNYXBDbGFpbXMiOnsiYXVkIjoiaHR0cDovLzIwLjI0NC41Ni4xNDQvZXZhbHVhdGlvbi1zZXJ2aWNlIiwiZW1haWwiOiJrdW5hbC4yM2IwMTMxMzAyQGFiZXMuYWMuaW4iLCJleHAiOjE3ODA5ODc4OTEsImlhdCI6MTc4MDk4Njk5MSwiaXNzIjoiQWZmb3JkIE1lZGljYWwgVGVjaG5vbG9naWVzIFByaXZhdGUgTGltaXRlZCIsImp0aSI6IjczOGFjMGEwLTViMDEtNDczZC04MjM5LTIxODZhN2NkZDdjMiIsImxvY2FsZSI6ImVuLUlOIiwibmFtZSI6Imt1bmFsIHNpbmdoIiwic3ViIjoiMjJmNGJlNGItYTE2ZC00N2MyLTk4MmUtOWQyMjg0NjQwMTdjIn0sImVtYWlsIjoia3VuYWwuMjNiMDEzMTMwMkBhYmVzLmFjLmluIiwibmFtZSI6Imt1bmFsIHNpbmdoIiwicm9sbE5vIjoiMjMwMDMyMDEzMDEzNiIsImFjY2Vzc0NvZGUiOiJjWHVxaHQiLCJjbGllbnRJRCI6IjIyZjRiZTRiLWExNmQtNDdjMi05ODJlLTlkMjI4NDY0MDE3YyIsImNsaWVudFNlY3JldCI6InlUYWVRZ0JuRENmVXFnZ2MifQ.JSqUF8JKdO_FEsd-j0u-asp9QrbHC4rjDIr8xzgY91g";
+
+const api = axios.create({
+  baseURL:
+    "http://4.224.186.213/evaluation-service",
+
+  headers: {
+    Authorization: `Bearer ${TOKEN}`,
+  },
+});
+
+export default api;
